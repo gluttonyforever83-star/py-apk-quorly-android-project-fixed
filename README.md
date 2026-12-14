@@ -1,1 +1,0 @@
-# py-apk-quorly-android-project-fixed
